@@ -774,11 +774,11 @@ transition:.3s;
 
 }
 
-.maps-button:hover{
-
-background:#008CBA;
-
+.whatsapp-button:hover{
+transform:translateY(-3px);
 }
+
+
 
 /* ======================= */
 /* FOOTER */
