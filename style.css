@@ -166,7 +166,9 @@ color:var(--gold);
 
 padding:110px 0;
 
-background:gold;
+background:
+    radial-gradient(circle at top right,#f8f1df,transparent 50%),
+linear-gradient(#ffffff,#faf8f3);
 
 }
 
@@ -483,7 +485,9 @@ font-size:40px;
 
 .studio{
 
-background:#faf9f6;
+background:linear-gradient(135deg,
+#faf8f2,
+#f4ecda);
 
 }
 
