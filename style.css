@@ -755,6 +755,28 @@ transition:.3s;
 
 }
 
+}
+
+.whatsapp-button{
+
+display:inline-flex;
+
+margin-top:20px;
+
+padding:16px 28px;
+
+background:var(--gold);
+
+color:white !important;
+
+border-radius:999px;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
 .maps-button:hover{
 
 background:var(--gold-dark);
