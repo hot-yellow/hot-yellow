@@ -340,7 +340,8 @@ font-size:52px;
 
 .section{
 
-padding:110px 0;
+    padding:110px 0;
+    padding-bottom: 0px;
     background: linear-gradient(gold,goldenrod);
 
 }
