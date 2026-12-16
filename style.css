@@ -164,7 +164,7 @@ color:var(--gold);
 
 .hero{
 
-
+padding:110px 0;
 
 background:linear-gradient(goldenrod,gold);
 
@@ -483,7 +483,7 @@ font-size:40px;
 /* ======================= */
 
 .studio{
-
+padding:110px 0;
 background:linear-gradient(#f3c60b,gold);
 
 }
@@ -779,7 +779,7 @@ footer{
 
 background:#171717;
 
-padding:45px 0;
+padding:1000px 0;
 
 color:white;
 
