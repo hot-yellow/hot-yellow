@@ -742,8 +742,8 @@ display:inline-flex;
 margin-top:20px;
 
 padding:16px 28px;
-
-background:var(--gold);
+    
+background:dodgerblue;
 
 color:white !important;
 
@@ -758,19 +758,17 @@ transition:.3s;
 
 .whatsapp-button{
 
-display:inline-flex;
-
-margin-top:20px;
-
-padding:16px 28px;
-
-background:var(--gold);
-
-color:white !important;
+    padding:16px 28px;
 
 border-radius:999px;
 
+background:#25D366;
+
+color:white;
+
 text-decoration:none;
+
+font-weight:700;
 
 transition:.3s;
 
@@ -778,7 +776,7 @@ transition:.3s;
 
 .maps-button:hover{
 
-background:var(--gold-dark);
+background:#008CBA;
 
 }
 
