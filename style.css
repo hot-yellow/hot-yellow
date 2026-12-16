@@ -779,7 +779,7 @@ footer{
 
 background:#171717;
 
-padding:1000px 0;
+padding:50px 0;
 
 color:white;
 
@@ -813,7 +813,7 @@ color:white;
 
 }
 
-@media(max-width:900px){
+@media(max-width:900px){x
 
 .contact-grid{
 
