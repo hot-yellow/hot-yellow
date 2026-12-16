@@ -166,11 +166,7 @@ color:var(--gold);
 
 padding:110px 0;
 
-background:
-
-radial-gradient(circle at top right,#f8f1df,transparent 35%),
-
-linear-gradient(#ffffff,#faf8f3);
+background:gold;
 
 }
 
@@ -639,13 +635,7 @@ grid-template-columns:1fr;
 
 padding:120px 0;
 
-background:
-
-linear-gradient(135deg,
-
-#faf8f2,
-
-#f4ecda);
+background:cyan;
 
 }
 
