@@ -485,9 +485,7 @@ font-size:40px;
 
 .studio{
 
-background:linear-gradient(135deg,
-#faf8f2,
-#f4ecda);
+background:linear-gradient(goldenrod,gold);
 
 }
 
@@ -639,7 +637,7 @@ grid-template-columns:1fr;
 
 padding:120px 0;
 
-background:cyan;
+background:linear-gradient(gold,goldenrod);
 
 }
 
